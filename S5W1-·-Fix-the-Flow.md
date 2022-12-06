@@ -1,3 +1,24 @@
 ## User flow, interactie en Wireflows
 > maandag 5 december 2022
 
+Sprint 5 begonnen we met een planning voor aankomende drie weken. Deze weken wil ik ook een inhaalslag maken met checkpoints afnemen omdat ik er nog 2 van de vorige sprint had openstaan. Hoe eerder ik die afrond, hoe beter ik bij blijf. Na de bespreking van de planning werden we geïntroduceerd met de aankondiging dat we deze sprint met `Javascript` gaan werken. Dit had ermee te maken dat veel medestudenten vastliepen met opmaken en nu het interactief wilde maken.
+
+Vervolgens kregen we een deeltaak om `wireflows` op te zetten om de interactie van een object weer te geven.
+In de eerste instantie had ik een `flow` gemaakt die een zoekfunctie liet weergeven, alleen moest de `wireflow` aansluiten op een `userstory`. In de `Github Projects` omgeving staan die opgesteld behalve een die de wens van een zoekbalk mogelijk maakt. Ik liet deze `wireflow` achterwege en begon met een bestaande section: de `feedback section` in de `footer`. 
+
+Deze deeltaak verliep stroef omdat ik met terugwerkende kracht een stuk code liet zien. 
+Tot slot werd vertelt dat deze deeltaak aanstaande woensdag gereed moest zijn. Dit is voor mij haalbaar.
+
+## Differentiatie
+> dinsdag 6 december 2022
+
+## Workshop over Programming User Interaction
+> woensdag 7 december 2022
+
+## Deep Dive Differentiatie Donderdag
+> donderdag 8 december 2022
+
+## Code/Design-review
+> vrijdag 9 december 2022
+
+
