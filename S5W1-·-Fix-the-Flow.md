@@ -6,7 +6,7 @@ Sprint 5 begonnen we met een planning voor aankomende drie weken. Deze weken wil
 Vervolgens kregen we een deeltaak om `wireflows` op te zetten om de interactie van een object weer te geven.
 In de eerste instantie had ik een `flow` gemaakt die een zoekfunctie liet weergeven, alleen moest de `wireflow` aansluiten op een `userstory`. In de `Github Projects` omgeving staan die opgesteld behalve een die de wens van een zoekbalk mogelijk maakt. Ik liet deze `wireflow` achterwege en begon met een bestaande section: de `feedback section` in de `footer`. 
 
-Deze deeltaak verliep stroef omdat ik met terugwerkende kracht een stuk code liet zien. 
+Deze deeltaak verliep stroef omdat ik met terugwerkende kracht een stuk code liet zien. Ik maakte het eerst voor mijzelf makkelijk om een `flowchart` te maken, maar was achteraf gezien niet nodig omdat ik daar tijd aan kwijt was. 
 Tot slot werd vertelt dat deze deeltaak aanstaande woensdag gereed moest zijn. Dit is voor mij haalbaar.
 
 ## Differentiatie
