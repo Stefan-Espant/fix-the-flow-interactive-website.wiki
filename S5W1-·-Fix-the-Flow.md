@@ -21,12 +21,22 @@ Ik heb vandaag  een indicatie gemaakt van mijn status van checkpoints in dlo van
 
 Nadat ik dinsdag de deeltaak 'Wireflow' had afgerond, na aanleiding van de genoemde deadline vandaag, kregen we het langverwachte college over `Javascript`. 
 
-Vandaag had ik ook twee checkpoints afgerond wat de teller op drie zette. 
+Vandaag had ik ook twee checkpoints afgerond wat de teller op drie nu zette. Mijn docent en ik merkte dat ik veel produceer en dat dat een valkuil kan vormen. Ik kreeg de leertaak All Human (S3) het volgende advies:
+
+> Whoah! Gruwelijk veel gedocumenteerd :) Dat mag wat ons betreft iets minder, maar als dit voor jezelf werkt, natuurlijk geen probleem. Probeer goed te kijken naar de gedragscriteria en Definition of Done onderaan bij een taak; je hoeft niet meer te doen dan dat. Over het algemeen: Keep It Simple. Misschien zelfs een dag in de week gewoon lekker vrij nemen :)
+
+Mijn docent ontdekte het journaal wat ik dagelijks bijhoud en dient als reflectie voor het ontwikkeldocument en proces om mijn ontwikkeling te monitoren. Net als in mijn privé leven probeer ik er alles uit te halen wat erin zit. Het is goed om in mijn achterhoofd ook tijdens de opleiding de rust te bewaken inplaats van totale, ongeëvenaarde prestaties te leveren. Voor de tweede checkpoint van de deeltaak "Schets je ontwikkeling" kreeg ik de volgende feedback:
+
+> Leuke praatplaat! En mooie metaforen :) Gun jezelf de “rust” tussendoor, misschien wel door niet in productiemodus te schieten, maar in een meer ondersteunende rol. Ik denk dat je prima ook andere studenten (en tegelijkertijd jezelf) kunt helpen door bijvoorbeeld mee te kijken met anderen, en feedback te geven op wat anderen doen. Op dat moment ben je dan namelijk niet aan het “maken”/schrijven/produceren/coderen, maar iets anders aan het doen met de materie die we hier aanbieden.
+
+Het heeft enigszins overeenkomsten met de eerdere genoemde feedback. Als aanvulling is het ook goed om meer zaken met een korrel zout te nemen.
 
 ## Deep Dive Differentiatie Donderdag
 > donderdag 8 december 2022
 
+Op deze "Differentiatie Donderdag" maakte ik kennis met de `dialog` tag waarmee een modal/dialog op een website mogelijk gemaakt kan worden. Dit is sinds een paar jaar mogelijk en is een stuk semantischer dan eerst. Ik zie veel potentie in dit element en hoop een kans te zien waarin ik dit kan toepassen.
+
 ## Code/Design-review
 > vrijdag 9 december 2022
 
-
+Vandaag kreeg ik te horen dat de vrijdagen een functionele betekenis krijgen om code te testen. 
