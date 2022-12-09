@@ -39,4 +39,6 @@ Op deze "Differentiatie Donderdag" maakte ik kennis met de `dialog` tag waarmee 
 ## Code/Design-review
 > vrijdag 9 december 2022
 
-Vandaag kreeg ik te horen dat de vrijdagen een functionele betekenis krijgen om code te testen. 
+Vandaag kreeg ik te horen dat de vrijdagen een functionele betekenis krijgen om code te testen. Vervolgens gingen we elkaars `wireflow` bekijken en `interactie` testen. Zo werd ik als eerst door mijn medestudent Anouk Boon gevraagd om haar wireflow te bekijken en te bespreken. Over het algemeen had ze dit goed begrepen. Ik voegde daaraan toe per keuze een state te maken. Zo had ze een `form` geschetst, zonder state die weergeeft als de gebruiker een veld fout in vult. Tevens gaf ik haar de tip, wanneer er gebruik word gemaakt van afbeeldingen, geen kruizen te zetten maar een krabbel te maken om aan te geven wat voor foto erin komt te staan. Dat geeft meer context. 
+
+Om aan te geven hoeveel er getest is vandaag, blijkt ook uit de review met mijn moment met de tweedejaars student Finn. 
