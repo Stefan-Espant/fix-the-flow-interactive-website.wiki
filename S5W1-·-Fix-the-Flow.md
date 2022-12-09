@@ -19,6 +19,8 @@ Ik heb vandaag  een indicatie gemaakt van mijn status van checkpoints in dlo van
 ## Workshop over Programming User Interaction
 > woensdag 7 december 2022
 
+Nadat ik dinsdag de deeltaak 'Wireflow' had  
+
 ## Deep Dive Differentiatie Donderdag
 > donderdag 8 december 2022
 
