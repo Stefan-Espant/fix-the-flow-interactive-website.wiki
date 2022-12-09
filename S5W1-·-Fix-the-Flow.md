@@ -19,7 +19,9 @@ Ik heb vandaag  een indicatie gemaakt van mijn status van checkpoints in dlo van
 ## Workshop over Programming User Interaction
 > woensdag 7 december 2022
 
-Nadat ik dinsdag de deeltaak 'Wireflow' had  
+Nadat ik dinsdag de deeltaak 'Wireflow' had afgerond, na aanleiding van de genoemde deadline vandaag, kregen we het langverwachte college over `Javascript`. 
+
+Vandaag had ik ook twee checkpoints afgerond wat de teller op drie zette. 
 
 ## Deep Dive Differentiatie Donderdag
 > donderdag 8 december 2022
