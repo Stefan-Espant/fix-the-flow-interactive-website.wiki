@@ -1,6 +1,8 @@
 ## User Interface Events
 > maandag 12 december 2022
 
+De tweede week van de sprint startte met een, in mijn ogen onwijs gave, deeltaak over `UI-events`. De opdracht was minstens tien verschillende events op een `a` element toe te passen. Een event hoeft niet alleen klikken te zijn, maar kan bijvoorbeeld ook worden geactiveerd door een beweging met jouw cursor. Zo had ik bijvoorbeeld een `mouse-enter`, `mouse-leave`, `wheel` en ook een `dblclick` event toegepast. Tevens had ik alle interacties een `infinite` waarde gegeven zodat die bij activatie oneindig blijft door loopen.
+
 ## Differentiatie
 > dinsdag 13 december 2022
 
