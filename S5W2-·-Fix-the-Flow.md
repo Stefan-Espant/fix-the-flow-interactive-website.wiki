@@ -6,6 +6,9 @@ De tweede week van de sprint startte met een, in mijn ogen onwijs gave, deeltaak
 ## Differentiatie
 > dinsdag 13 december 2022
 
+Op deze differentiatie dag nam ik deel aan nog een uitleg over `keyframes`. 
+Ook had ik vandaag checkpoint 10 afgerond over `custom-properties`
+
 ## Forms en states II
 > woensdag 14 december 2022
 
