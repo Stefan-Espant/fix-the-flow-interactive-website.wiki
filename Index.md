@@ -15,6 +15,6 @@ De taken die in mij opkwamen waren:
 * Screenreader gebruiken
 
 Uit de bovenstaande taken maakte ik van de eerste drie taken een scenario.<br>
-"Je hebt de website gebruikt om informatie te verzamelen over de WCAG richtlijnen en wilt een emotie achter laten hoe je de website hebt ervaren. "
+"Je hebt de website gebruikt om informatie te verzamelen over de WCAG richtlijnen en wilt een emotie achter laten hoe je de website hebt ervaren."
 
-Ik testte mijn product aan mijn medestudent Mokhtar Akle. 
+Ik testte mijn product aan mijn medestudent Mokhtar Akle. Hij ondervond geen problemen met het vinden van de `feedback section`. Wanneer hij over de knop hoverde, vond hij het grappig dat de emotie extra werd geuit. Een leuke extra. Ik vroeg ook nog extra of hij het kleurcontrast wilde vergroten. Dat lukte hem en gaf mij een advies om de feedback knoppen aan te passen omdat het een klein beetje weg viel. Ik bood hem de oplossing om een `border` toe te voegen waar hij erg enthousiast van werd. 
