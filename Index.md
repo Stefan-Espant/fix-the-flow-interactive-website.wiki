@@ -2,7 +2,7 @@
 
 Voor dit project had ik twee `interacties` ontworpen: een `feedback section` waar de gebruiker feedback kon achterlaten en een `back to top button` waarbij de gebruiker direct terug word gebracht naar het begin van de pagina. 
 
-Zie de READ.me voor meer details.
+<img width="500" alt="Schermafbeelding 2023-01-27 om 21 10 41" src="https://user-images.githubusercontent.com/89298385/215187630-bdd77db7-26bb-4ad7-ae56-f7841464975a.png">
 
 ## 2. Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt
 
