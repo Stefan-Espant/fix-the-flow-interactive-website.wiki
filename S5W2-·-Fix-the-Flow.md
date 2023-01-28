@@ -11,6 +11,7 @@ Ook had ik vandaag checkpoint 10 afgerond over `custom-properties` met succes. M
 
 ## Forms en states II
 > woensdag 14 december 2022
+Deze woensdag begonnen we met een college over html formulieren. Hoe is een `form` opgebouwd en zorg je ervoor dat je een semantische structuur hebt opgebouwd die kan verbinden met een backend systeem die de afhandeling verder uitvoert. 
 
 ## Deep Dive Differentiatie Donderdag
 > donderdag 15 december 2022
